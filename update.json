@@ -6,14 +6,42 @@
       "title": "ImageGlass 10: Rebuilt for Speed and Cross-Platform Support",
       "description": "This release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
       "changelogUrl": "https://imageglass.org/news/introducing-imageglass-10-rebuilt-for-speed-and-cross-platform-support-107",
-      "publishedDate": "2026/08/25 00:00:00"
+      "publishedDate": "2026/08/25 00:00:00",
+      "artifacts": {
+        "win-x64-msix": {
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.5.825/ImageGlass_10.0.5.825_win-x64.msix",
+          "sha256": "29405f2c805ee73a4920800fefa81ba244da2e7e0d887ef6fedf69639915239f",
+          "size": 46249732,
+          "packageVersion": "10.0.825.0"
+        },
+        "win-arm64-msix": {
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.5.825/ImageGlass_10.0.5.825_win-arm64.msix",
+          "sha256": "481128b5e0f298f4ff6836396224345dcaa2567f519745847eba2e0d83c6ebcf",
+          "size": 43915046,
+          "packageVersion": "10.0.825.0"
+        }
+      }
     },
     "beta": {
       "version": "10.0.5.825",
       "title": "ImageGlass 10: Rebuilt for Speed and Cross-Platform Support",
       "description": "This release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
       "changelogUrl": "https://imageglass.org/news/introducing-imageglass-10-rebuilt-for-speed-and-cross-platform-support-107",
-      "publishedDate": "2026/08/25 00:00:00"
+      "publishedDate": "2026/08/25 00:00:00",
+      "artifacts": {
+        "win-x64-msix": {
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.5.825/ImageGlass_10.0.5.825_win-x64.msix",
+          "sha256": "29405f2c805ee73a4920800fefa81ba244da2e7e0d887ef6fedf69639915239f",
+          "size": 46249732,
+          "packageVersion": "10.0.825.0"
+        },
+        "win-arm64-msix": {
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.5.825/ImageGlass_10.0.5.825_win-arm64.msix",
+          "sha256": "481128b5e0f298f4ff6836396224345dcaa2567f519745847eba2e0d83c6ebcf",
+          "size": 43915046,
+          "packageVersion": "10.0.825.0"
+        }
+      }
     },
     "kobe": {
       "version": "10.0.5.825",
