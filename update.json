@@ -1,54 +1,58 @@
+
+
+
 {
   "apiVersion": 1.1,
   "releases": {
     "stable": {
-      "version": "10.0.5.825",
+      "version": "10.0.6.906",
       "title": "ImageGlass 10: Rebuilt for Speed and Cross-Platform Support",
-      "description": "This release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
+      "description": "Update 2:\r\n- Improved HDR tone mapping\r\n-Improved slideshow mode\r\n-Improved mouse XButton clicks\r\n- Fixed memory leak from Gallery control\r\n\r\n----------------------------------------\r\nThis release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
       "changelogUrl": "https://imageglass.org/news/introducing-imageglass-10-rebuilt-for-speed-and-cross-platform-support-107",
-      "publishedDate": "2026/08/25 00:00:00",
+      "publishedDate": "2026/09/05 00:00:00",
       "artifacts": {
         "win-x64-msix": {
-          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.5.825/ImageGlass_10.0.5.825_win-x64.msix",
-          "sha256": "29405f2c805ee73a4920800fefa81ba244da2e7e0d887ef6fedf69639915239f",
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-x64.msix",
+          "sha256": "c83592c7c79dbfa492aed7e1385051eb14a29eb69bba05ddeb15ac051f48ebc5",
           "size": 46249732,
-          "packageVersion": "10.0.825.0"
+          "packageVersion": "10.0.906.0"
         },
         "win-arm64-msix": {
-          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.5.825/ImageGlass_10.0.5.825_win-arm64.msix",
-          "sha256": "481128b5e0f298f4ff6836396224345dcaa2567f519745847eba2e0d83c6ebcf",
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-arm64.msix",
+          "sha256": "b7b2b7d25680d10752406d57df62d3f82782f8cfbdbd7b1d898c12a81337a3a5",
           "size": 43915046,
-          "packageVersion": "10.0.825.0"
+          "packageVersion": "10.0.906.0"
         }
       }
     },
     "beta": {
-      "version": "10.0.5.825",
+      "version": "10.0.6.906",
       "title": "ImageGlass 10: Rebuilt for Speed and Cross-Platform Support",
-      "description": "This release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
+      "description": "Update 2:\r\n- Improved HDR tone mapping\r\n-Improved slideshow mode\r\n-Improved mouse XButton clicks\r\n- Fixed memory leak from Gallery control\r\n\r\n----------------------------------------\r\nThis release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
       "changelogUrl": "https://imageglass.org/news/introducing-imageglass-10-rebuilt-for-speed-and-cross-platform-support-107",
-      "publishedDate": "2026/08/25 00:00:00",
+      "publishedDate": "2026/09/05 00:00:00",
       "artifacts": {
         "win-x64-msix": {
-          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.5.825/ImageGlass_10.0.5.825_win-x64.msix",
-          "sha256": "29405f2c805ee73a4920800fefa81ba244da2e7e0d887ef6fedf69639915239f",
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-x64.msix",
+          "sha256": "c83592c7c79dbfa492aed7e1385051eb14a29eb69bba05ddeb15ac051f48ebc5",
           "size": 46249732,
-          "packageVersion": "10.0.825.0"
+          "packageVersion": "10.0.906.0"
         },
         "win-arm64-msix": {
-          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.5.825/ImageGlass_10.0.5.825_win-arm64.msix",
-          "sha256": "481128b5e0f298f4ff6836396224345dcaa2567f519745847eba2e0d83c6ebcf",
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-arm64.msix",
+          "sha256": "b7b2b7d25680d10752406d57df62d3f82782f8cfbdbd7b1d898c12a81337a3a5",
           "size": 43915046,
-          "packageVersion": "10.0.825.0"
+          "packageVersion": "10.0.906.0"
         }
       }
     },
     "kobe": {
-      "version": "10.0.5.825",
+      "version": "10.0.6.906",
       "title": "ImageGlass 10: Rebuilt for Speed and Cross-Platform Support",
-      "description": "This release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
+      "description": "Update 2:\r\n- Improved HDR tone mapping\r\n-Improved slideshow mode\r\n-Improved mouse XButton clicks\r\n- Fixed memory leak from Gallery control\r\n\r\n----------------------------------------\r\nThis release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
       "changelogUrl": "https://imageglass.org/news/introducing-imageglass-10-rebuilt-for-speed-and-cross-platform-support-107",
-      "publishedDate": "2026/08/25 00:00:00"
+      "publishedDate": "2026/09/05 00:00:00"
     }
   }
 }
+
