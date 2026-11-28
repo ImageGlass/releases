@@ -23,23 +23,23 @@
       }
     },
     "beta": {
-      "version": "10.0.6.906",
-      "title": "ImageGlass 10: Rebuilt for Speed and Cross-Platform Support",
+      "version": "10.1.0.1128",
+      "title": "ImageGlass 10.1 Beta Now Processes Photos 6x Faster, 10x for HDR",
       "description": "Update 2:\r\n- Improved HDR tone mapping\r\n- Improved slideshow mode\r\n- Improved mouse XButton clicks\r\n- Fixed memory leak from Gallery control\r\n\r\n----------------------------------------\r\nThis release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
-      "changelogUrl": "https://imageglass.org/news/introducing-imageglass-10-rebuilt-for-speed-and-cross-platform-support-107",
-      "publishedDate": "2026/09/05 00:00:00",
+      "changelogUrl": "https://imageglass.org/news/imageglass-10-1-beta-now-processes-photos-6x-faster-10x-for-hdr-112",
+      "publishedDate": "2026/11/28 00:00:00",
       "artifacts": {
         "win-x64-msix": {
-          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-x64.msix",
-          "sha256": "c83592c7c79dbfa492aed7e1385051eb14a29eb69bba05ddeb15ac051f48ebc5",
-          "size": 46249732,
-          "packageVersion": "10.0.906.0"
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1128-beta/ImageGlass_10.1.0.1128-beta_win-x64.msix",
+          "sha256": "49a97ed588154c2ad460dffd10f1225c3725a7c6f3880c0a0fb9c587e86cb59f",
+          "size": 48890083,
+          "packageVersion": "10.1.0.1128"
         },
         "win-arm64-msix": {
-          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-arm64.msix",
-          "sha256": "b7b2b7d25680d10752406d57df62d3f82782f8cfbdbd7b1d898c12a81337a3a5",
-          "size": 43915046,
-          "packageVersion": "10.0.906.0"
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1128-beta/ImageGlass_10.1.0.1128-beta_win-arm64.msix",
+          "sha256": "b75e6d6e430652f44ebf2aea7c3890f384df987c53d238fce58887d085f5234f",
+          "size": 46236493,
+          "packageVersion": "10.1.0.1128"
         }
       }
     },
