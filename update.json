@@ -2,54 +2,53 @@
   "apiVersion": 1.1,
   "releases": {
     "stable": {
-      "version": "10.0.6.906",
-      "title": "ImageGlass 10: Rebuilt for Speed and Cross-Platform Support",
-      "description": "Update 2:\r\n- Improved HDR tone mapping\r\n- Improved slideshow mode\r\n- Improved mouse XButton clicks\r\n- Fixed memory leak from Gallery control\r\n\r\n----------------------------------------\r\nThis release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
-      "changelogUrl": "https://imageglass.org/news/introducing-imageglass-10-rebuilt-for-speed-and-cross-platform-support-107",
-      "publishedDate": "2026/09/05 00:00:00",
+      "version": "10.1.0.1221",
+      "title": "Announcing ImageGlass 10.1: ~6x Faster Photo Processing, New Printing, and Projector Tool",
+      "description": "ImageGlass 10.1 is available today for Windows, macOS, and Linux.\r\n- Photo processing is now ~7x faster for color-managed photos and ~10x faster for HDR photos.\r\n- Print window with live preview, photo layouts and Save as PDF\r\n- Print the selected area from Crop tool\r\n- Projector tool: show the photo on other monitors, sync zoom and pan, highlight the cursor\r\n- Transition effects for slideshow and photo navigation\r\n- 'Use Explorer sort order' supports third-party file managers\r\n- Supports high resolution animated image formats",
+      "changelogUrl": "https://imageglass.org/news/announcing-imageglass-10-1-6x-faster-photo-processing-new-printing-and-projector-tool-115",
+      "publishedDate": "2026/12/18 00:00:00",
       "artifacts": {
         "win-x64-msix": {
-          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-x64.msix",
-          "sha256": "c83592c7c79dbfa492aed7e1385051eb14a29eb69bba05ddeb15ac051f48ebc5",
-          "size": 46249732,
-          "packageVersion": "10.0.906.0"
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-x64.msix",
+          "sha256": "5a029508e10adbf3cd27ef0cc8fe1db1678ad8b7901dd6c2f8f0e93bc2fdb15a",
+          "size": 49092670,
+          "packageVersion": "10.1.0.1221"
         },
         "win-arm64-msix": {
-          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-arm64.msix",
-          "sha256": "b7b2b7d25680d10752406d57df62d3f82782f8cfbdbd7b1d898c12a81337a3a5",
-          "size": 43915046,
-          "packageVersion": "10.0.906.0"
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-arm64.msix",
+          "sha256": "9b8d15f85c54a5b1db78deff9f5730ceed7a44c3cfca8512c4ff4cce77597609",
+          "size": 46378021,
+          "packageVersion": "10.1.0.1221"
         }
       }
     },
     "beta": {
-      "version": "10.1.0.1128",
-      "title": "ImageGlass 10.1 Beta Now Processes Photos 6x Faster, 10x for HDR",
-      "description": "Update 2:\r\n- Improved HDR tone mapping\r\n- Improved slideshow mode\r\n- Improved mouse XButton clicks\r\n- Fixed memory leak from Gallery control\r\n\r\n----------------------------------------\r\nThis release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
-      "changelogUrl": "https://imageglass.org/news/imageglass-10-1-beta-now-processes-photos-6x-faster-10x-for-hdr-112",
-      "publishedDate": "2026/11/28 00:00:00",
+      "version": "10.1.0.1221",
+      "title": "Announcing ImageGlass 10.1: ~6x Faster Photo Processing, New Printing, and Projector Tool",
+      "description": "ImageGlass 10.1 is available today for Windows, macOS, and Linux.\r\n- Photo processing is now ~7x faster for color-managed photos and ~10x faster for HDR photos.\r\n- Print window with live preview, photo layouts and Save as PDF\r\n- Print the selected area from Crop tool\r\n- Projector tool: show the photo on other monitors, sync zoom and pan, highlight the cursor\r\n- Transition effects for slideshow and photo navigation\r\n- 'Use Explorer sort order' supports third-party file managers\r\n- Supports high resolution animated image formats",
+      "changelogUrl": "https://imageglass.org/news/announcing-imageglass-10-1-6x-faster-photo-processing-new-printing-and-projector-tool-115",
+      "publishedDate": "2026/12/18 00:00:00",
       "artifacts": {
         "win-x64-msix": {
-          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1128-beta/ImageGlass_10.1.0.1128-beta_win-x64.msix",
-          "sha256": "49a97ed588154c2ad460dffd10f1225c3725a7c6f3880c0a0fb9c587e86cb59f",
-          "size": 48890083,
-          "packageVersion": "10.1.0.1128"
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-x64.msix",
+          "sha256": "5a029508e10adbf3cd27ef0cc8fe1db1678ad8b7901dd6c2f8f0e93bc2fdb15a",
+          "size": 49092670,
+          "packageVersion": "10.1.0.1221"
         },
         "win-arm64-msix": {
-          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1128-beta/ImageGlass_10.1.0.1128-beta_win-arm64.msix",
-          "sha256": "b75e6d6e430652f44ebf2aea7c3890f384df987c53d238fce58887d085f5234f",
-          "size": 46236493,
-          "packageVersion": "10.1.0.1128"
+          "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-arm64.msix",
+          "sha256": "9b8d15f85c54a5b1db78deff9f5730ceed7a44c3cfca8512c4ff4cce77597609",
+          "size": 46378021,
+          "packageVersion": "10.1.0.1221"
         }
       }
     },
     "kobe": {
-      "version": "10.0.6.906",
-      "title": "ImageGlass 10: Rebuilt for Speed and Cross-Platform Support",
-      "description": "Update 2:\r\n- Improved HDR tone mapping\r\n- Improved slideshow mode\r\n- Improved mouse XButton clicks\r\n- Fixed memory leak from Gallery control\r\n\r\n----------------------------------------\r\nThis release marks a massive milestone: a complete rewrite from the ground up. ImageGlass 10 is rebuilt on .NET and Avalonia, bringing a single, unified codebase natively to Windows, macOS, and Linux.",
-      "changelogUrl": "https://imageglass.org/news/introducing-imageglass-10-rebuilt-for-speed-and-cross-platform-support-107",
-      "publishedDate": "2026/09/05 00:00:00"
+      "version": "10.1.0.1221",
+      "title": "Announcing ImageGlass 10.1: ~6x Faster Photo Processing, New Printing, and Projector Tool",
+      "description": "ImageGlass 10.1 is available today for Windows, macOS, and Linux.\r\n- Photo processing is now ~7x faster for color-managed photos and ~10x faster for HDR photos.\r\n- Print window with live preview, photo layouts and Save as PDF\r\n- Print the selected area from Crop tool\r\n- Projector tool: show the photo on other monitors, sync zoom and pan, highlight the cursor\r\n- Transition effects for slideshow and photo navigation\r\n- 'Use Explorer sort order' supports third-party file managers\r\n- Supports high resolution animated image formats",
+      "changelogUrl": "https://imageglass.org/news/announcing-imageglass-10-1-6x-faster-photo-processing-new-printing-and-projector-tool-115",
+      "publishedDate": "2026/12/18 00:00:00"
     }
   }
 }
-
