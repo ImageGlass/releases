@@ -10,14 +10,14 @@
       "artifacts": {
         "win-x64-msix": {
           "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-x64.msix",
-          "sha256": "5a029508e10adbf3cd27ef0cc8fe1db1678ad8b7901dd6c2f8f0e93bc2fdb15a",
-          "size": 49092670,
+          "sha256": "016fe76cba7ab119a815a55af9ce954878c003fd3697d1fb3e5a27a87a3cbde6",
+          "size": 49108182,
           "packageVersion": "10.1.0.1221"
         },
         "win-arm64-msix": {
           "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-arm64.msix",
-          "sha256": "9b8d15f85c54a5b1db78deff9f5730ceed7a44c3cfca8512c4ff4cce77597609",
-          "size": 46378021,
+          "sha256": "0beeb2f090fedddf93d2c62b9f8594eaaa1ac9313327d0c1dfcdd668af3ab217",
+          "size": 46377968,
           "packageVersion": "10.1.0.1221"
         }
       }
@@ -31,14 +31,14 @@
       "artifacts": {
         "win-x64-msix": {
           "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-x64.msix",
-          "sha256": "5a029508e10adbf3cd27ef0cc8fe1db1678ad8b7901dd6c2f8f0e93bc2fdb15a",
-          "size": 49092670,
+          "sha256": "016fe76cba7ab119a815a55af9ce954878c003fd3697d1fb3e5a27a87a3cbde6",
+          "size": 49108182,
           "packageVersion": "10.1.0.1221"
         },
         "win-arm64-msix": {
           "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-arm64.msix",
-          "sha256": "9b8d15f85c54a5b1db78deff9f5730ceed7a44c3cfca8512c4ff4cce77597609",
-          "size": 46378021,
+          "sha256": "0beeb2f090fedddf93d2c62b9f8594eaaa1ac9313327d0c1dfcdd668af3ab217",
+          "size": 46377968,
           "packageVersion": "10.1.0.1221"
         }
       }
